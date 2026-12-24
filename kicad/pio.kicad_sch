@@ -4644,7 +4644,7 @@
 		(fields_autoplaced yes)
 		(uuid "556e2030-9c07-4c74-a23c-0a836f3a7d3f")
 		(property "Reference" "U2"
-			(at 133.0041 66.04 0)
+			(at 132.9533 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4654,8 +4654,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Z80 PIO A"
-			(at 133.0041 68.58 0)
+		(property "Value" "Z80 PIO B"
+			(at 132.9533 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
