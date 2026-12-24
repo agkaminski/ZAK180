@@ -3971,7 +3971,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1K5"
+		(property "Value" "5K1"
 			(at 86.36 153.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5731,7 +5731,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1K5"
+		(property "Value" "5K1"
 			(at 74.168 153.67 0)
 			(show_name no)
 			(do_not_autoplace no)
