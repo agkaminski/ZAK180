@@ -4212,14 +4212,14 @@
 		)
 		(uuid "88c3ec6e-39a6-460d-9a60-260a60b513e8")
 	)
-	(text_box "Ident/MFM\n\n00 - invalid\n01 - AT mode\n10 - Model 30\n11 - PS/2\n\nAT mode selected"
+	(text_box "Ident/MFM\n\n00 - Model 30\n01 - PS/2 mode\n10 - invalid\n11 - AT mode\n\nAT mode selected"
 		(exclude_from_sim no)
 		(at 43.18 86.36 0)
-		(size 22.86 17.78)
+		(size 22.86 18.2607)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
-			(type default)
+			(type solid)
 		)
 		(fill
 			(type none)
