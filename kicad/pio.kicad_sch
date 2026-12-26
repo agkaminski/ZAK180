@@ -4454,7 +4454,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Fuse"
+		(property "Value" "500 mA"
 			(at 189.23 58.4199 0)
 			(show_name no)
 			(do_not_autoplace no)

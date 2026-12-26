@@ -8014,6 +8014,17 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Fast-ish memories needed:\nRAM <= 70 ns\nROM <= 150 ns"
+		(exclude_from_sim no)
+		(at 194.056 109.728 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e043ea2c-44f4-4caa-b172-03db6f25e178")
+	)
 	(junction
 		(at 115.57 184.15)
 		(diameter 0)

@@ -7127,12 +7127,6 @@
 		(uuid "db066fbc-6635-4d61-889b-9f5050c2a5b4")
 	)
 	(junction
-		(at 86.36 187.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "dc6444be-1374-4bd9-b63b-6828e41babfb")
-	)
-	(junction
 		(at 200.66 67.31)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7185,10 +7179,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fff5c862-c289-46d6-9e67-d74ba3f627d1")
-	)
-	(no_connect
-		(at 102.87 185.42)
-		(uuid "13ae956a-afa0-42d1-a80b-caa089078080")
 	)
 	(no_connect
 		(at 81.28 110.49)
@@ -7764,16 +7754,6 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 182.88) (xy 87.63 182.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "10a7075a-f28c-46bf-a9b2-1455754fba23")
-	)
-	(wire
-		(pts
 			(xy 200.66 59.69) (xy 203.2 59.69)
 		)
 		(stroke
@@ -7861,16 +7841,6 @@
 			(type default)
 		)
 		(uuid "1c08bb07-8700-4a52-bdac-5aa60e1a2f72")
-	)
-	(wire
-		(pts
-			(xy 86.36 187.96) (xy 87.63 187.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1e651b5a-bf27-4761-ba10-70cc9431e14b")
 	)
 	(wire
 		(pts
@@ -8432,16 +8402,6 @@
 		)
 		(uuid "4b75b7e2-defc-4850-9137-94afca31b393")
 	)
-	(wire
-		(pts
-			(xy 86.36 187.96) (xy 86.36 182.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4cad4035-d4a8-44f7-b110-a525bd11af21")
-	)
 	(bus
 		(pts
 			(xy 193.04 52.07) (xy 193.04 105.41)
@@ -8601,16 +8561,6 @@
 			(type default)
 		)
 		(uuid "5b2a688e-9d2e-410f-a1f0-0f7dfc456011")
-	)
-	(wire
-		(pts
-			(xy 86.36 189.23) (xy 86.36 187.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5b320c1d-695d-4667-9c4c-0679ceff0e92")
 	)
 	(bus
 		(pts
@@ -14185,84 +14135,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 86.36 189.23 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "762e63ad-7c4b-40a8-ad0c-647c371c9e42")
-		(property "Reference" "#PWR085"
-			(at 86.36 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 86.36 194.31 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 86.36 189.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 86.36 189.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 86.36 189.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "663f5d3a-6116-42a8-a47a-ad5f1e135479")
-		)
-		(instances
-			(project "zak180"
-				(path "/ca48b56d-33a4-442b-b1b9-aaf2c2c8d68d/f772451e-6b0a-44d2-8d0b-110d70bebcb8"
-					(reference "#PWR085")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_name "74LS32_1")
 		(lib_id "74xx:74LS32")
 		(at 168.91 87.63 0)
@@ -16037,122 +15909,6 @@
 				(path "/ca48b56d-33a4-442b-b1b9-aaf2c2c8d68d/f772451e-6b0a-44d2-8d0b-110d70bebcb8"
 					(reference "#PWR0148")
 					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "74xx:74LS32")
-		(at 95.25 185.42 0)
-		(unit 4)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "bad1a3a7-bd69-41ee-92a1-b1b6a2bf3a93")
-		(property "Reference" "U27"
-			(at 95.25 176.53 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "74HC32"
-			(at 95.25 179.07 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
-			(at 95.25 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74LS32"
-			(at 95.25 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Quad 2-input OR"
-			(at 95.25 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "12"
-			(uuid "0b71ce0a-006c-463b-8fb4-f2df33d647bf")
-		)
-		(pin "9"
-			(uuid "256eb288-386f-4a66-b4bf-0c249cc545ce")
-		)
-		(pin "3"
-			(uuid "97e67dbc-363a-4360-a427-2b36b0d1fe03")
-		)
-		(pin "4"
-			(uuid "3c321ab7-23fc-4e74-a22b-8dd19733d868")
-		)
-		(pin "10"
-			(uuid "57af4b31-53ca-407c-99b9-40a54a644568")
-		)
-		(pin "1"
-			(uuid "23f18f7a-a501-4545-8c80-a13c81c23e56")
-		)
-		(pin "13"
-			(uuid "9b9b226d-5871-418a-9b20-6185396dfca2")
-		)
-		(pin "5"
-			(uuid "4fa8f14a-a371-4b47-ad9d-88a5caeb93cf")
-		)
-		(pin "14"
-			(uuid "0cd32652-9b58-4288-9976-e2c027e3c5c6")
-		)
-		(pin "7"
-			(uuid "f597f4b5-068e-4122-a288-c71d6f001243")
-		)
-		(pin "2"
-			(uuid "14703c4f-07c6-41c0-8d5c-59ca5e108da4")
-		)
-		(pin "8"
-			(uuid "37f9ac99-1480-4980-ab85-7954825f40b0")
-		)
-		(pin "11"
-			(uuid "883b51a7-da53-4a72-ab6e-116213c88617")
-		)
-		(pin "6"
-			(uuid "b0be2e14-db1b-4828-97fa-78924136f63a")
-		)
-		(instances
-			(project "zak180"
-				(path "/ca48b56d-33a4-442b-b1b9-aaf2c2c8d68d/f772451e-6b0a-44d2-8d0b-110d70bebcb8"
-					(reference "U27")
-					(unit 4)
 				)
 			)
 		)
