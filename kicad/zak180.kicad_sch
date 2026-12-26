@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "ZAK180")
-		(date "2026-12-25")
+		(date "2026-12-26")
 		(rev "D")
 		(company "A.K.")
 	)
@@ -2720,6 +2720,12 @@
 		(uuid "720f70e9-a8a7-444b-9d2c-3923acf97925")
 	)
 	(junction
+		(at 110.49 177.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "74ac01cd-f191-46a4-8dba-c67bb60d6818")
+	)
+	(junction
 		(at 137.16 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2762,16 +2768,10 @@
 		(uuid "ac0e1736-9358-4299-ab09-3e02d33eec87")
 	)
 	(junction
-		(at 157.48 180.34)
+		(at 110.49 180.34)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "acb595d2-02bb-4410-ab71-8c3c1df037d6")
-	)
-	(junction
-		(at 110.49 154.94)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b2e7b483-3722-4bd3-b38f-7390c22b030d")
 	)
 	(junction
 		(at 134.62 26.67)
@@ -2970,16 +2970,6 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 157.48) (xy 110.49 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "11fce36c-741c-4577-8900-d3815f1e54ab")
-	)
-	(wire
-		(pts
 			(xy 158.75 152.4) (xy 172.72 152.4)
 		)
 		(stroke
@@ -2987,6 +2977,16 @@
 			(type default)
 		)
 		(uuid "135e615f-2e1a-42d3-8829-c4bcfe4c7f93")
+	)
+	(wire
+		(pts
+			(xy 110.49 152.4) (xy 110.49 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "150cc039-eee9-4a1c-bdb2-54f8aa20918c")
 	)
 	(wire
 		(pts
@@ -3020,7 +3020,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 180.34) (xy 157.48 177.8)
+			(xy 110.49 180.34) (xy 110.49 177.8)
 		)
 		(stroke
 			(width 0)
@@ -3077,6 +3077,16 @@
 			(type default)
 		)
 		(uuid "23449318-e983-48b0-850a-ab4d9fb0662f")
+	)
+	(wire
+		(pts
+			(xy 109.22 152.4) (xy 110.49 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24b2469e-85f1-432b-94cc-58ef5a183e53")
 	)
 	(wire
 		(pts
@@ -3370,16 +3380,6 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 154.94) (xy 110.49 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4cdfded9-19a5-48ef-915d-388f8cf05dcf")
-	)
-	(wire
-		(pts
 			(xy 120.65 111.76) (xy 120.65 165.1)
 		)
 		(stroke
@@ -3417,6 +3417,16 @@
 			(type default)
 		)
 		(uuid "4e0e4ec0-b2db-4b20-9eef-ee676e9dfd80")
+	)
+	(wire
+		(pts
+			(xy 110.49 180.34) (xy 167.64 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e2434ff-6188-4a8f-aa41-b9162f4c64b3")
 	)
 	(wire
 		(pts
@@ -3530,7 +3540,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 129.54) (xy 125.73 129.54)
+			(xy 140.97 129.54) (xy 127 129.54)
 		)
 		(stroke
 			(width 0)
@@ -3540,7 +3550,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 182.88) (xy 157.48 180.34)
+			(xy 110.49 182.88) (xy 110.49 180.34)
 		)
 		(stroke
 			(width 0)
@@ -3687,16 +3697,6 @@
 			(type default)
 		)
 		(uuid "7668414a-2b4c-450f-b5ac-3dc26057049c")
-	)
-	(wire
-		(pts
-			(xy 110.49 152.4) (xy 109.22 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "770873ef-c3ff-41b4-ae26-6caf382be245")
 	)
 	(wire
 		(pts
@@ -3920,16 +3920,6 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 154.94) (xy 110.49 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9b7ab2c6-69e3-478a-b589-2ec70580dad2")
-	)
-	(wire
-		(pts
 			(xy 77.47 128.27) (xy 92.71 128.27)
 		)
 		(stroke
@@ -3980,7 +3970,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 177.8) (xy 156.21 177.8)
+			(xy 110.49 177.8) (xy 109.22 177.8)
 		)
 		(stroke
 			(width 0)
@@ -4030,7 +4020,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 182.88) (xy 157.48 182.88)
+			(xy 109.22 182.88) (xy 110.49 182.88)
 		)
 		(stroke
 			(width 0)
@@ -4410,7 +4400,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 129.54) (xy 125.73 154.94)
+			(xy 127 129.54) (xy 127 157.48)
 		)
 		(stroke
 			(width 0)
@@ -4440,7 +4430,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 180.34) (xy 36.83 180.34)
+			(xy 93.98 180.34) (xy 36.83 180.34)
 		)
 		(stroke
 			(width 0)
@@ -4570,7 +4560,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 157.48) (xy 110.49 157.48)
+			(xy 109.22 157.48) (xy 127 157.48)
 		)
 		(stroke
 			(width 0)
@@ -4627,16 +4617,6 @@
 			(type default)
 		)
 		(uuid "fb88d977-e1a9-4863-821b-6b6ad92e88eb")
-	)
-	(wire
-		(pts
-			(xy 167.64 180.34) (xy 157.48 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fde0f171-b484-470d-bdbb-5e74d432f931")
 	)
 	(bus
 		(pts
@@ -4796,7 +4776,7 @@
 	)
 	(symbol
 		(lib_id "74xx:74HC00")
-		(at 148.59 180.34 180)
+		(at 101.6 180.34 180)
 		(unit 4)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4807,7 +4787,7 @@
 		(fields_autoplaced yes)
 		(uuid "14861c4d-a4c1-43c6-b278-c6d0e633f832")
 		(property "Reference" "U16"
-			(at 148.5983 171.45 0)
+			(at 101.6083 171.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4817,7 +4797,7 @@
 			)
 		)
 		(property "Value" "74HC00"
-			(at 148.5983 173.99 0)
+			(at 101.6083 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4827,7 +4807,7 @@
 			)
 		)
 		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
-			(at 148.59 180.34 0)
+			(at 101.6 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4838,7 +4818,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74hc00"
-			(at 148.59 180.34 0)
+			(at 101.6 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4849,7 +4829,7 @@
 			)
 		)
 		(property "Description" "quad 2-input NAND gate"
-			(at 148.59 180.34 0)
+			(at 101.6 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
