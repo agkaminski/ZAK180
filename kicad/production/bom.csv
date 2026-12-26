@@ -1,5 +1,4 @@
 ﻿Designator,Footprint,Quantity,Value,LCSC Part #
-C1,CP_Radial_D5.0mm_P2.50mm,1,4u7,
 "C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C20, C21, C22, C23, C24, C25, C26, C32, C35, C36, C37, C4, C40, C41, C42, C43, C44, C45, C46, C47, C48, C5, C52, C53, C56, C57, C59, C6, C7, C70, C71, C72, C8, C9",C_Disc_D5.0mm_W2.5mm_P2.50mm,44,100n,
 "C2, C3, C38, C39",C_Disc_D5.0mm_W2.5mm_P2.50mm,4,22p,
 C27,C_Disc_D5.0mm_W2.5mm_P2.50mm,1,47n,
@@ -7,6 +6,7 @@ C27,C_Disc_D5.0mm_W2.5mm_P2.50mm,1,47n,
 "C30, C49, C50, C51, C58",CP_Radial_D5.0mm_P2.50mm,5,10u,
 C33,C_Disc_D5.0mm_W2.5mm_P2.50mm,1,10n,
 "C54, C55",CP_Radial_D10.0mm_P5.00mm,2,470u,
+C60,C_Disc_D5.0mm_W2.5mm_P2.50mm,1,4n7,
 D1,LED_D5.0mm,1,HALT,
 D2,LED_D5.0mm,1,POWER,
 F1,Fuse_Littelfuse_395Series,1,Fuse,
