@@ -134,6 +134,17 @@ The bootloader, drivers, kernel and user programs are in the
 [ZAKOS](https://github.com/agkaminski/ZAKOS) repository, together with the
 instructions on how to prepare a boot floppy disk.
 
+## Simulator
+
+The computer can be simulated on a PC with
+[ZAKSIM](https://github.com/agkaminski/ZAKSIM), which also has a built-in
+debugger. ZAK180 is the default machine, it can be also selected explicitly with
+`--machine zak180`:
+
+```
+zaksim --machine zak180 --floppy disk.img eprom.bin
+```
+
 ## Repository structure
 
 ### 3dprint
